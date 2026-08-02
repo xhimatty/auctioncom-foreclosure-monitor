@@ -6,8 +6,6 @@ Automatically extracts real-time active foreclosure listings from Auction.com an
 
 * [Overview](#overview)
 
-* [Why This Project?](#why-this-project)
-
 * [Features](#features)
 
 * [How It Works](#how-it-works)
@@ -27,13 +25,11 @@ Automatically extracts real-time active foreclosure listings from Auction.com an
 
 ## Overview
 
-Auction.com updates foreclosure listings constantly as auctions are scheduled, removed, postponed, canceled, or sold. To track these changes reliably without relying on the overhead and fragility of browser automation and HTML parsing, the system analyses network traffic to identify the direct API endpoints used by the website, extracts the listing records directly, and exports daily structured CSV files for continuous monitoring and status tracking.
+Auction.com updates foreclosure listings constantly as auctions are scheduled, removed, postponed, canceled, or sold, making manual monitoring repetitive and time consuming, often leading to missed opportunities. To track these changes reliably without relying on the overhead and fragility of browser automation and HTML parsing, the system analyses network traffic to identify the direct API endpoints used by the website, extracts the listing records directly, and exports daily structured CSV files for continuous monitoring and status tracking.
 
-## Why This Project?
 
-Checking foreclosure listings manually quickly becomes repetitive, especially when new listings appear and existing ones change status, often leading to missed opportunities.
+This system automates the daily collection of active foreclosure listings from Auction.com, standardises the data, anonymises sensitive identifiers, and delivers structured datasets that can be searched, filtered, or compared between runs, and that simplify property sourcing, market monitoring, historical tracking, ROI analysis, and investment decision making without the need for daily manual browsing.
 
-This system automates that process by scraping listing information and exporting it into a usable format that can be searched, filtered, or compared between runs.
 
 ## Features
 
