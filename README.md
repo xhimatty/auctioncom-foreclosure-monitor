@@ -1,6 +1,7 @@
 # Auction.com Foreclosure Monitoring System
 
-Automatically extracts real-time active foreclosure listings from Auction.com and exports the results to a structured CSV file daily for monitoring.
+Automatically extracts real-time active foreclosure listings from Auction.com, a website protected by Imperva/Incapsula, and exports the results to a structured CSV file daily for monitoring.
+
 
 ## Table of Contents
 
@@ -25,8 +26,7 @@ Automatically extracts real-time active foreclosure listings from Auction.com an
 
 ## Overview
 
-Auction.com updates foreclosure listings constantly as auctions are scheduled, removed, postponed, canceled, or sold, making manual monitoring repetitive and time consuming, often leading to missed opportunities. To track these changes reliably without relying on the overhead and fragility of browser automation and HTML parsing, the system analyses network traffic to identify the direct API endpoints used by the website, extracts the listing records directly, and exports daily structured CSV files for continuous monitoring and status tracking.
-
+Auction.com updates foreclosure listings constantly as auctions are scheduled, removed, postponed, canceled, or sold, making manual monitoring repetitive and time consuming, often leading to missed opportunities. To track these changes reliably without the overhead and fragility of browser automation, the system analyses network traffic to identify the direct API endpoints, extracts the listing records directly from the Imperva/Incapsula-protected website, and exports daily structured CSV files for continuous monitoring and status tracking.
 
 This system automates the daily collection of active foreclosure listings from Auction.com, standardises the data, anonymises sensitive identifiers, and delivers structured datasets that can be searched, filtered, or compared between runs, and that simplify property sourcing, market monitoring, historical tracking, ROI analysis, and investment decision making without the need for daily manual browsing.
 
@@ -34,6 +34,8 @@ This system automates the daily collection of active foreclosure listings from A
 ## Features
 
 * Collects top active foreclosure listings from Auction.com's website.
+
+* Bypasses Imperva/Incapsula anti-bot protection through direct HTTP requests.
 
 * Avoids relying on brittle browser automation and fragile CSS selectors.
 
